@@ -83,6 +83,16 @@ function PortfolioPage() {
     />
   );
 
+  const ScreenshotPreview = ({ src, label }: { src: string; label: string }) => (
+    <button
+      type="button"
+      className="k-card-thumb"
+      aria-label={label}
+      style={{ backgroundImage: `url('${src}')`, backgroundSize: 'cover', backgroundPosition: 'center', border: 'none' }}
+      onClick={(event) => openLightbox(src, event)}
+    />
+  );
+
   const ThumbPlaceholder = () => (
     <div className="k-card-thumb">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
@@ -107,7 +117,7 @@ function PortfolioPage() {
 
       {/* Stats */}
       <div className="stats-bar reveal">
-        <div className="stat"><div className="stat-num">10</div><div className="stat-label">проектов</div></div>
+        <div className="stat"><div className="stat-num">10</div><div className="stat-label">проектов на витрине</div></div>
         <div className="stat"><div className="stat-num">3</div><div className="stat-label">категории</div></div>
       </div>
 
@@ -119,7 +129,7 @@ function PortfolioPage() {
             <div className="col-head ch-infra">
               <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01"/><path d="M17 12h.01"/><path d="M7 12h.01"/></svg></div>
               <div className="col-info"><div className="col-label">Инфраструктура</div><div className="col-sublabel">Методическая база</div></div>
-              <div className="col-count">3</div>
+              <div className="col-count">4</div>
             </div>
             <div className="col-body cb-infra">
               <a href="https://sev-umm.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
@@ -140,6 +150,12 @@ function PortfolioPage() {
                 <div className="k-card-desc">Единое расписание T&amp;D-центра: фильтры по сотрудникам, типам событий, локациям и датам. Графики Ганта в двух разрезах — по сотрудникам и по событиям.</div>
                 <span className="k-card-tag kt-infra">платформа</span>
               </a>
+              <article className="k-card">
+                <ScreenshotPreview src="img/luna-life.png" label="Увеличить скриншот главной страницы «Жизнь Луны»" />
+                <div className="k-card-head"><div className="k-card-name">Жизнь Луны</div></div>
+                <div className="k-card-desc">Личная платформа о жизни лабрадора Луны. В одном месте собраны медкарта, лента жизни, занятия, уход и памятки для догситтера и передержки.</div>
+                <span className="k-card-tag kt-infra">платформа</span>
+              </article>
             </div>
           </div>
 
@@ -148,7 +164,7 @@ function PortfolioPage() {
             <div className="col-head ch-skills">
               <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7.5L12 22l3-5.5c2-2 4-4.5 4-7.5a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
               <div className="col-info"><div className="col-label">Развитие навыков</div><div className="col-sublabel">Тренажёры мышления</div></div>
-              <div className="col-count">2</div>
+              <div className="col-count">3</div>
             </div>
             <div className="col-body cb-skills">
               <a href="https://sevtrain.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
@@ -163,6 +179,12 @@ function PortfolioPage() {
                 <div className="k-card-desc">Браузерный тренажёр креативного мышления. Россия, 1888 год. Меценат Корзинкин готовит четыре серии испытаний. 4 серии × 3 задания, ~45 минут, 3 варианта контента для повторных прохождений.</div>
                 <span className="k-card-tag kt-skills">тренажёр</span>
               </a>
+              <article className="k-card">
+                <ScreenshotPreview src="img/lila.png" label="Увеличить скриншот игрового поля «Лила»" />
+                <div className="k-card-head"><div className="k-card-name">Лила</div></div>
+                <div className="k-card-desc">Мобильная версия игры «Лила». На игровом поле 72 клетки. У каждой есть название, короткое послание и связанная глава книги.</div>
+                <span className="k-card-tag kt-skills">игра / развитие</span>
+              </article>
             </div>
           </div>
 
