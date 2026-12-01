@@ -83,12 +83,12 @@ function PortfolioPage() {
     />
   );
 
-  const ScreenshotPreview = ({ src, label }: { src: string; label: string }) => (
+  const ScreenshotPreview = ({ src, label, position = "center" }: { src: string; label: string; position?: string }) => (
     <button
       type="button"
       className="k-card-thumb"
       aria-label={label}
-      style={{ backgroundImage: `url('${src}')`, backgroundSize: 'cover', backgroundPosition: 'center', border: 'none' }}
+      style={{ backgroundImage: `url('${src}')`, backgroundSize: 'cover', backgroundPosition: position, border: 'none' }}
       onClick={(event) => openLightbox(src, event)}
     />
   );
@@ -151,7 +151,7 @@ function PortfolioPage() {
                 <span className="k-card-tag kt-infra">платформа</span>
               </a>
               <article className="k-card">
-                <ScreenshotPreview src="img/luna-life.png" label="Увеличить скриншот главной страницы «Жизнь Луны»" />
+                <ScreenshotPreview src="img/luna-life-mobile.jpg" label="Увеличить скриншот мобильной главной «Жизнь Луны»" position="center 23%" />
                 <div className="k-card-head"><div className="k-card-name">Жизнь Луны</div></div>
                 <div className="k-card-desc">Личная платформа о жизни лабрадора Луны. В одном месте собраны медкарта, лента жизни, занятия, уход и памятки для догситтера и передержки.</div>
                 <span className="k-card-tag kt-infra">платформа</span>
