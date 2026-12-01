@@ -228,16 +228,16 @@ function PortfolioPage() {
               <div className="col-count">2</div>
             </div>
             <div className="col-body cb-sites">
-              <a href="https://gptsi518-git.github.io/sev1/" className="k-card" target="_blank" rel="noopener noreferrer">
-                <ThumbWithImage src="img/portfolio.jpg" />
-                <div className="k-card-head"><div className="k-card-name">Портфолио Елены Сидоренко</div><span className="k-card-arrow" aria-hidden="true">→</span></div>
-                <div className="k-card-desc">Личное портфолио специалиста по корпоративному обучению и ИИ. В отдельных кейсах — задачи, принятые решения и результаты проектов.</div>
-                <span className="k-card-tag kt-sites">сайт</span>
-              </a>
               <a href="https://teamlab.ru/" className="k-card" target="_blank" rel="noopener noreferrer">
                 <ThumbWithImage src="img/teamlab.jpg" />
                 <div className="k-card-head"><div className="k-card-name">Сайт TeamLab</div><span className="k-card-arrow" aria-hidden="true">→</span></div>
                 <div className="k-card-desc">Деловые игры, тренинги и программы командообразования для компаний. На сайте можно познакомиться с форматами и выбрать подходящий для своей команды.</div>
+                <span className="k-card-tag kt-sites">сайт</span>
+              </a>
+              <a href="https://gptsi518-git.github.io/sev1/" className="k-card" target="_blank" rel="noopener noreferrer">
+                <ThumbWithImage src="img/portfolio.jpg" />
+                <div className="k-card-head"><div className="k-card-name">Портфолио Елены Сидоренко</div><span className="k-card-arrow" aria-hidden="true">→</span></div>
+                <div className="k-card-desc">Личное портфолио специалиста по корпоративному обучению и ИИ. В отдельных кейсах — задачи, принятые решения и результаты проектов.</div>
                 <span className="k-card-tag kt-sites">сайт</span>
               </a>
             </div>
