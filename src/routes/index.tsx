@@ -7,7 +7,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Вайбкодинг-проекты — Елена Сидоренко" },
-      { name: "description", content: "T&D-методолог — не только проектирую обучение, но и создаю цифровые инструменты для него" },
+      { name: "description", content: "T&D-методолог — проектирую обучение и создаю цифровые инструменты для него и не только" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -107,7 +107,7 @@ function PortfolioPage() {
         <div className="hero-inner">
           <div className="hero-badge">Вайбкодинг-проекты</div>
           <h1>Цифровая мастерская<br/><em>Елены Сидоренко</em></h1>
-          <p className="hero-sub">T&D-методолог — не только проектирую обучение, но и создаю цифровые инструменты для него</p>
+          <p className="hero-sub">T&D-методолог — проектирую обучение и создаю цифровые инструменты для него и не только</p>
           <button className="hero-cta" onClick={scrollToKanban}>
             Смотреть проекты
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
