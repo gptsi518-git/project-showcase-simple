@@ -117,7 +117,7 @@ function PortfolioPage() {
 
       {/* Stats */}
       <div className="stats-bar reveal">
-        <div className="stat"><div className="stat-num">10</div><div className="stat-label">проектов на витрине</div></div>
+        <div className="stat"><div className="stat-num">11</div><div className="stat-label">проектов на витрине</div></div>
         <div className="stat"><div className="stat-num">3</div><div className="stat-label">категории</div></div>
       </div>
 
@@ -193,7 +193,7 @@ function PortfolioPage() {
             <div className="col-head ch-auto">
               <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
               <div className="col-info"><div className="col-label">Автоматизация</div><div className="col-sublabel">Ускорение</div></div>
-              <div className="col-count">3</div>
+              <div className="col-count">4</div>
             </div>
             <div className="col-body cb-auto">
               <a href="https://sev-prompt.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
@@ -202,6 +202,11 @@ function PortfolioPage() {
                 <div className="k-card-desc">Единая платформа с библиотеками промтов для корпоративных задач. Первая библиотека — «Разработка обучения» по модели ADDIE, 48 промтов.</div>
                 <span className="k-card-tag kt-auto">платформа</span>
               </a>
+              <article className="k-card">
+                <div className="k-card-head"><div className="k-card-name">ИИ-агент / личный помощник</div></div>
+                <div className="k-card-desc">Личный ИИ-помощник в Telegram для повседневных и рабочих задач. Ищет и сравнивает информацию, готовит краткие сводки, помогает планировать проекты и подсказывает следующие шаги. Может предложить, когда стоит вернуться к задаче, и настроить отдельного ИИ-агента под конкретную цель.</div>
+                <span className="k-card-tag kt-auto">инструмент</span>
+              </article>
               <a href="https://sev-calculator-t2m.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
                 <ThumbWithImage src="img/t2m.png" />
                 <div className="k-card-head"><div className="k-card-name">Калькулятор T2M</div><span className="k-card-arrow">→</span></div>
