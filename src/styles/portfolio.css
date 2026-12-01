@@ -156,12 +156,12 @@ html { scroll-behavior: smooth; }
 
 .kanban-section {
   padding: 3rem 2rem 4rem;
-  max-width: 1200px; margin: 0 auto;
+  max-width: 1320px; margin: 0 auto;
 }
 
 .kanban {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.2rem; align-items: start;
 }
 
@@ -174,6 +174,7 @@ html { scroll-behavior: smooth; }
 .ch-infra { background: var(--col-infra); }
 .ch-skills { background: var(--col-skills); }
 .ch-auto { background: var(--col-auto); }
+.ch-sites { background: var(--cocoa); color: var(--white); min-height: 4.88rem; }
 
 .col-icon {
   width: 32px; height: 32px; border-radius: 10px;
@@ -211,6 +212,7 @@ html { scroll-behavior: smooth; }
 .cb-infra { background: var(--col-infra-light); }
 .cb-skills { background: var(--col-skills-light); }
 .cb-auto { background: var(--col-auto-light); }
+.cb-sites { background: rgba(83, 53, 49, 0.1); }
 
 .k-card-thumb {
   width: 100%;
@@ -332,6 +334,7 @@ html { scroll-behavior: smooth; }
 
 .kt-infra { background: rgba(100,133,162,0.15); color: var(--col-infra-deep); }
 .kt-skills { background: rgba(207,59,95,0.12); color: var(--col-skills-deep); }
+.kt-sites { background: rgba(83, 53, 49, 0.1); color: var(--cocoa); }
 .kt-auto { background: rgba(115,17,24,0.12); color: var(--col-auto); }
 .kt-soon {
   background: rgba(83,53,49,0.1);
@@ -532,7 +535,11 @@ html { scroll-behavior: smooth; }
 
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
-@media (max-width: 820px) {
+@media (max-width: 1080px) {
+  .kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
   .kanban { grid-template-columns: 1fr; gap: 1.5rem; }
   .stats-bar { gap: 1.5rem; }
 }

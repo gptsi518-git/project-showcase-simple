@@ -117,8 +117,8 @@ function PortfolioPage() {
 
       {/* Stats */}
       <div className="stats-bar reveal">
-        <div className="stat"><div className="stat-num">11</div><div className="stat-label">проектов на витрине</div></div>
-        <div className="stat"><div className="stat-num">3</div><div className="stat-label">категории</div></div>
+        <div className="stat"><div className="stat-num">13</div><div className="stat-label">проектов на витрине</div></div>
+        <div className="stat"><div className="stat-num">4</div><div className="stat-label">категории</div></div>
       </div>
 
       {/* Kanban */}
@@ -221,6 +221,27 @@ function PortfolioPage() {
               </a>
             </div>
           </div>
+          <div className="col reveal">
+            <div className="col-head ch-sites">
+              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+              <div className="col-info"><div className="col-label">Сайты и лендинги</div></div>
+              <div className="col-count">2</div>
+            </div>
+            <div className="col-body cb-sites">
+              <a href="https://gptsi518-git.github.io/sev1/" className="k-card" target="_blank" rel="noopener noreferrer">
+                <ThumbWithImage src="img/portfolio.jpg" />
+                <div className="k-card-head"><div className="k-card-name">Портфолио Елены Сидоренко</div><span className="k-card-arrow" aria-hidden="true">→</span></div>
+                <div className="k-card-desc">Личное портфолио специалиста по корпоративному обучению и ИИ. В отдельных кейсах — задачи, принятые решения и результаты проектов.</div>
+                <span className="k-card-tag kt-sites">сайт</span>
+              </a>
+              <a href="https://teamlab.ru/" className="k-card" target="_blank" rel="noopener noreferrer">
+                <ThumbWithImage src="img/teamlab.jpg" />
+                <div className="k-card-head"><div className="k-card-name">Сайт TeamLab</div><span className="k-card-arrow" aria-hidden="true">→</span></div>
+                <div className="k-card-desc">Деловые игры, тренинги и программы командообразования для компаний. На сайте можно познакомиться с форматами и выбрать подходящий для своей команды.</div>
+                <span className="k-card-tag kt-sites">сайт</span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -250,18 +271,6 @@ function PortfolioPage() {
           )}
           {pwError && <div className="closed-pw-error" style={{ display: 'block' }}>Неверный пароль</div>}
           <div className={`closed-projects${unlocked ? ' unlocked' : ''}`}>
-            <a href="#" className="k-card" target="_blank" rel="noopener noreferrer">
-              <ThumbPlaceholder />
-              <div className="k-card-head"><div className="k-card-name">Портфолио</div><span className="k-card-arrow">→</span></div>
-              <div className="k-card-desc">Лендинг-портфолио с подстраницами кейсов.</div>
-              <span className="k-card-tag" style={{ background: 'rgba(83,53,49,0.1)', color: 'var(--cocoa)' }}>сайт</span>
-            </a>
-            <a href="#" className="k-card" target="_blank" rel="noopener noreferrer">
-              <ThumbPlaceholder />
-              <div className="k-card-head"><div className="k-card-name">Сайт TeamLab</div><span className="k-card-arrow">→</span></div>
-              <div className="k-card-desc">4 HTML-страницы с единой дизайн-системой.</div>
-              <span className="k-card-tag" style={{ background: 'rgba(83,53,49,0.1)', color: 'var(--cocoa)' }}>сайт</span>
-            </a>
             <a href="#" className="k-card" target="_blank" rel="noopener noreferrer">
               <ThumbPlaceholder />
               <div className="k-card-head"><div className="k-card-name">Платформа для мастермайндов</div><span className="k-card-arrow">→</span></div>
