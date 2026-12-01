@@ -132,6 +132,12 @@ function PortfolioPage() {
               <div className="col-count">4</div>
             </div>
             <div className="col-body cb-infra">
+              <article className="k-card">
+                <ScreenshotPreview src="img/luna-life-mobile.jpg" label="Увеличить скриншот мобильной главной «Жизнь Луны»" position="center 23%" />
+                <div className="k-card-head"><div className="k-card-name">Жизнь Луны</div></div>
+                <div className="k-card-desc">Личная платформа о жизни лабрадора Луны. В одном месте собраны медкарта, лента жизни, занятия, уход и памятки для догситтера и передержки.</div>
+                <span className="k-card-tag kt-infra">платформа</span>
+              </article>
               <a href="https://sev-umm.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
                 <ThumbWithImage src="img/registry.png" />
                 <div className="k-card-head"><div className="k-card-name">Реестр учебно-методических материалов</div><span className="k-card-arrow">→</span></div>
@@ -150,12 +156,6 @@ function PortfolioPage() {
                 <div className="k-card-desc">Единое расписание T&amp;D-центра: фильтры по сотрудникам, типам событий, локациям и датам. Графики Ганта в двух разрезах — по сотрудникам и по событиям.</div>
                 <span className="k-card-tag kt-infra">платформа</span>
               </a>
-              <article className="k-card">
-                <ScreenshotPreview src="img/luna-life-mobile.jpg" label="Увеличить скриншот мобильной главной «Жизнь Луны»" position="center 23%" />
-                <div className="k-card-head"><div className="k-card-name">Жизнь Луны</div></div>
-                <div className="k-card-desc">Личная платформа о жизни лабрадора Луны. В одном месте собраны медкарта, лента жизни, занятия, уход и памятки для догситтера и передержки.</div>
-                <span className="k-card-tag kt-infra">платформа</span>
-              </article>
             </div>
           </div>
 
