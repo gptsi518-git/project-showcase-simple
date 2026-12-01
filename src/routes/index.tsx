@@ -196,17 +196,17 @@ function PortfolioPage() {
               <div className="col-count">4</div>
             </div>
             <div className="col-body cb-auto">
+              <article className="k-card">
+                <div className="k-card-head"><div className="k-card-name">ИИ-агент / личный помощник</div></div>
+                <div className="k-card-desc">Личный ИИ-помощник в Telegram для повседневных и рабочих задач. Ищет и сравнивает информацию, готовит краткие сводки, помогает планировать проекты и подсказывает следующие шаги. Может предложить, когда стоит вернуться к задаче, и настроить отдельного ИИ-агента под конкретную цель.</div>
+                <span className="k-card-tag kt-auto">инструмент</span>
+              </article>
               <a href="https://sev-prompt.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
                 <ThumbWithImage src="img/promtoteka.png" />
                 <div className="k-card-head"><div className="k-card-name">Промтотека</div><span className="k-card-arrow">→</span></div>
                 <div className="k-card-desc">Единая платформа с библиотеками промтов для корпоративных задач. Первая библиотека — «Разработка обучения» по модели ADDIE, 48 промтов.</div>
                 <span className="k-card-tag kt-auto">платформа</span>
               </a>
-              <article className="k-card">
-                <div className="k-card-head"><div className="k-card-name">ИИ-агент / личный помощник</div></div>
-                <div className="k-card-desc">Личный ИИ-помощник в Telegram для повседневных и рабочих задач. Ищет и сравнивает информацию, готовит краткие сводки, помогает планировать проекты и подсказывает следующие шаги. Может предложить, когда стоит вернуться к задаче, и настроить отдельного ИИ-агента под конкретную цель.</div>
-                <span className="k-card-tag kt-auto">инструмент</span>
-              </article>
               <a href="https://sev-calculator-t2m.lovable.app" className="k-card" target="_blank" rel="noopener noreferrer">
                 <ThumbWithImage src="img/t2m.png" />
                 <div className="k-card-head"><div className="k-card-name">Калькулятор T2M</div><span className="k-card-arrow">→</span></div>
