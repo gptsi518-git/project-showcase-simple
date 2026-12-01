@@ -127,7 +127,7 @@ function PortfolioPage() {
           {/* Column 1: Инфраструктура */}
           <div className="col reveal">
             <div className="col-head ch-infra">
-              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01"/><path d="M17 12h.01"/><path d="M7 12h.01"/></svg></div>
+              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></svg></div>
               <div className="col-info"><div className="col-label">Инфраструктура</div><div className="col-sublabel">Базы</div></div>
               <div className="col-count">4</div>
             </div>
@@ -162,7 +162,7 @@ function PortfolioPage() {
           {/* Column 2: Развитие навыков */}
           <div className="col reveal">
             <div className="col-head ch-skills">
-              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7.5L12 22l3-5.5c2-2 4-4.5 4-7.5a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
               <div className="col-info"><div className="col-label">Развитие навыков</div><div className="col-sublabel">Тренажеры</div></div>
               <div className="col-count">3</div>
             </div>
@@ -191,7 +191,7 @@ function PortfolioPage() {
           {/* Column 3: Автоматизация */}
           <div className="col reveal">
             <div className="col-head ch-auto">
-              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
               <div className="col-info"><div className="col-label">Автоматизация</div><div className="col-sublabel">Ускорение</div></div>
               <div className="col-count">4</div>
             </div>
@@ -223,7 +223,7 @@ function PortfolioPage() {
           </div>
           <div className="col reveal">
             <div className="col-head ch-sites">
-              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+              <div className="col-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
               <div className="col-info"><div className="col-label">Сайты и лендинги</div></div>
               <div className="col-count">2</div>
             </div>
