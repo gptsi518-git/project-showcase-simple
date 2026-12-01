@@ -197,6 +197,7 @@ function PortfolioPage() {
             </div>
             <div className="col-body cb-auto">
               <article className="k-card">
+                <ScreenshotPreview src="img/lulu-dialog.png" label="Увеличить фрагмент переписки с ИИ-помощником в Telegram" />
                 <div className="k-card-head"><div className="k-card-name">ИИ-агент / личный помощник</div></div>
                 <div className="k-card-desc">Личный ИИ-помощник в Telegram для повседневных и рабочих задач. Ищет и сравнивает информацию, готовит краткие сводки, помогает планировать проекты и подсказывает следующие шаги. Может предложить, когда стоит вернуться к задаче, и настроить отдельного ИИ-агента под конкретную цель.</div>
                 <span className="k-card-tag kt-auto">инструмент</span>
