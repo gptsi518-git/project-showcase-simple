@@ -56,7 +56,7 @@ function PortfolioPage() {
   const checkPassword = useCallback(async () => {
     const pw = pwRef.current?.value.trim() || '';
     const hash = await hashPassword(pw);
-    if (hash === 'ab780348c44733fb0ceb90b0d9cc3f0b606946914481e488cb5773c5e32af14c') {
+    if (hash === '4e844482755e013175e67bd15c4e29b4e5e7fa760ee27912a2dabb791cfeef21') {
       setUnlocked(true);
       setPwError(false);
     } else {
