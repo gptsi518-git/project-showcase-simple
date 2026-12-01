@@ -152,7 +152,7 @@ function PortfolioPage() {
               </a>
               <a href="#" className="k-card" aria-disabled="true" onClick={(e) => e.preventDefault()}>
                 <ThumbWithImage src="img/schedule.png" />
-                <div className="k-card-head"><div className="k-card-name">Расписание центра</div><span className="k-card-arrow">→</span></div>
+                <div className="k-card-head"><div className="k-card-name">Расписание центра</div></div>
                 <div className="k-card-desc">Единое расписание T&amp;D-центра: фильтры по сотрудникам, типам событий, локациям и датам. Графики Ганта в двух разрезах — по сотрудникам и по событиям.</div>
                 <span className="k-card-tag kt-infra">платформа</span>
               </a>
@@ -210,7 +210,7 @@ function PortfolioPage() {
               </a>
               <a href="#" className="k-card" aria-disabled="true" onClick={(e) => e.preventDefault()}>
                 <ThumbWithImage src="img/cases.png" />
-                <div className="k-card-head"><div className="k-card-name">Генерация кейсов</div><span className="k-card-arrow">→</span></div>
+                <div className="k-card-head"><div className="k-card-name">Генерация кейсов</div></div>
                 <div className="k-card-desc">Автоматическая генерация учебных кейсов на основе поиска актуальных новостей в области железнодорожного транспорта по всему миру. Свежая фактура для тренингов и разборов — без ручного мониторинга.</div>
                 <span className="k-card-tag kt-auto">инструмент</span>
               </a>
